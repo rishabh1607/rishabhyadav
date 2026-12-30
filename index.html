@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rishabh Yadav • Portfolio</title>
+    <link rel="icon" type="image/png" href="img/rishabh.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="logo"><img alt="Rishabh Yadav" src="img/rishabh.png"><span>Rishabh
+                <b>Yadav</b></span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="hire-btn">Hire Me</a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HOME -->
+    <section id="home" class="home">
+        <div class="left-hero">
+            <div class="badge">
+                <span class="dot"></span>
+                Open to Opportunities
+            </div>
+            <h3><span>Hello I'm</span></h3>
+            <h1>Rishabh <span>Yadav</span></h1>
+            <h2>I'm a <span class="typed" id="typed"></span><span class="cursor"> |</span></h2>
+            <p><span>Full-stack web developer </span>who loves creating clean, responsive, and user-friendly
+                applications.</p>
+            <p>Think like an attacker. Build like a defender.</p>
+
+            <div class="hero-btns">
+                <a href="resume.pdf" download class="btn btn-fill">Download Resume</a>
+                <a href="#contact" class="btn">Hire Me</a>
+            </div>
+
+            <div class="hero-social">
+                <a href="https://linkedin.com/in/rishabh-yadav1607" target="_blank" rel="noopener"
+                    aria-label="LinkedIn">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                    </svg>
+                </a>
+
+                <a href="https://youtube.com/@Diploma_Network" target="_blank" rel="noopener" aria-label="YouTube">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                    </svg>
+                </a>
+
+                <a href="https://github.com/rishabh1607" target="_blank" rel="noopener" aria-label="GitHub">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="right-hero">
+            <div class="photo-card">
+                <div class="ring"></div>
+                <img class="photo" src="img/profile.png" alt="Rishabh Yadav">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+        <div class="section-head">
+            <div class="badge">Passionate Developer • Security Learner</div>
+            <h2>About <span>Rishabh Yadav</span></h2>
+            <p>Crafting responsive, secure, and scalable websites, one line of code at a time.</p>
+        </div>
+
+        <div class="ab-boxes">
+            <article class="card">
+                <div class="icon">🧑‍💻</div>
+                <h3>My Story</h3>
+                <p>I am a Computer Science student & fresher web developer from Uttar Pradesh, a learner first and a
+                    builder always. I love creating
+                    simple, affordable technology that solves real problems faced by people in villages every single
+                    day.</p>
+            </article>
+
+            <article class="card">
+                <div class="icon">🚀</div>
+                <h3>Our Mission</h3>
+                <p>To build simple, practical and affordable technology that solves everyday problems for villagers and
+                    brings help right to their doorstep.</p>
+            </article>
+
+            <article class="card">
+                <div class="icon">🎯</div>
+                <h3>Career Vision</h3>
+                <p>I'm a learner first, a builder always. My goal is to develop practical, affordable technology for
+                    villagers and help people without leaving home.</p>
+            </article>
+        </div>
+
+        <div class="about-me">
+            <div class="profile-top">
+                <div class="avatar">
+                    <img src="img/profile.png" alt="Rishabh Yadav">
+                </div>
+
+                <div class="profile-text">
+                    <h3>Rishabh Yadav</h3>
+                    <p class="role">Full-Stack Web Developer &amp; Ethical Hacker</p>
+                    <p>Security is part of how I code. I'm learning to find and fix common web vulnerabilities,
+                        always ethically and with permission.</p>
+                    <a href="#contact" class="cta">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="ab-cards">
+                <div class="ab-card">
+                    <small>Experience</small>
+                    <h3>Fresher</h3>
+                    <p>Project building</p>
+                </div>
+                <div class="ab-card">
+                    <small>Speciality</small>
+                    <h3>Full-Stack Web</h3>
+                    <p>Frontend and backend</p>
+                </div>
+                <div class="ab-card">
+                    <small>Focus</small>
+                    <h3>Ethical Hacking</h3>
+                    <p>Junior Penetration Tester</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section skills">
+        <div class="section-head">
+            <div class="badge">Technical Expertise</div>
+            <h2>Skills &amp; <span>Technologies</span></h2>
+            <p>Languages, frameworks, and tools I use and keep learning every day.</p>
+        </div>
+
+        <div class="skills-inner">
+            <div class="filters" id="filters">
+                <button class="filter active" data-filter="all">All Skills</button>
+                <button class="filter" data-filter="frontend">Frontend</button>
+                <button class="filter" data-filter="backend">Backend</button>
+                <button class="filter" data-filter="languages">Languages</button>
+                <button class="filter" data-filter="ai">AI &amp; ML</button>
+                <button class="filter" data-filter="tools">Tools &amp; Cloud</button>
+                <button class="filter" data-filter="soft">Soft Skills</button>
+            </div>
+
+            <div class="skill-grid" id="skillGrid"></div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section education">
+        <div class="section-head">
+            <div class="badge">My Journey</div>
+            <h2>My <span>Education</span></h2>
+            <p>The path that shaped my skills and mindset.</p>
+        </div>
+
+        <div class="edu-inner">
+            <div class="timeline">
+                <div class="item">
+                    <div class="edu-card">
+                        <span class="year">2024 - 2027</span>
+                        <h3>Diploma in Computer Science</h3>
+                        <p class="college">Government Polytechnic Premdhar Patti Pratapgarh</p>
+                        <p class="desc">Focused on web development, data structures and building real-world projects.
+                        </p>
+                        <span class="status">Pursuing</span>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="edu-card">
+                        <span class="year">2024</span>
+                        <h3>High School (10th)</h3>
+                        <p class="college">UPMSP</p>
+                        <p class="desc">Built the foundation in maths and science.</p>
+                        <span class="status">Score: 83%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+        <div class="section-head">
+            <div class="badge">My Work</div>
+            <h2>My <span>Projects</span></h2>
+            <p>Things I have built while learning, each one teaching me something new.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <div class="project-progress">
+                        <span class="status-badge complete">Complete</span>
+                    </div>
+                    <img src="img/portfolio.png" alt="Project Image">
+                </div>
+                <div class="project-body">
+                    <h3>Secure • Portfolio </h3>
+                    <p>Ek ya do line me batao ye project kya karta hai aur kis problem ko solve karta hai.</p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://your-live-link.com" target="_blank" rel="noopener" class="btn btn-fill">Live
+                            Demo</a>
+                        <a href="https://github.com/rishabh1607/rishabhyadav" target="_blank" rel="noopener"
+                            class="btn">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <div class="project-progress">
+                        <span class="status-badge in-progress">In Progress</span>
+                    </div>
+                    <img src="rishabh.png" alt="Project Image">
+                </div>
+                <div class="project-body">
+                    <h3>Rydexa • Bike Rental Website</h3>
+                    <p>Ek ya do line me batao ye project kya karta hai aur kis problem ko solve karta hai.</p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Django</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://your-live-link.com" target="_blank" rel="noopener" class="btn btn-fill">Live
+                            Demo</a>
+                        <a href="https://github.com/rishabh1607/" target="_blank" rel="noopener" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="project-card">
+                <div class="project-thumb">
+                    <div class="project-progress">
+                        <span class="status-badge in-planned">Planned</span>
+                    </div>
+                    <img src="rishabh.png" alt="Project Image">
+                </div>
+                <div class="project-body">
+                    <h3>Ride Booking • In Villages</h3>
+                    <p>Ek ya do line me batao ye project kya karta hai aur kis problem ko solve karta hai.</p>
+                    <div class="project-tags">
+                        <span>Security</span>
+                        <span>Python</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/rishabh1607/" target="_blank" rel="noopener" class="btn">GitHub</a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <div class="section-head">
+            <div class="badge">Get In Touch</div>
+            <h2>Contact <span>Me</span></h2>
+            <p>Have a project, an opportunity or just a question? Send me a message and I will reply soon.</p>
+        </div>
+
+        <div class="contact-wrap">
+
+            <div class="contact-info">
+                <a class="info-card" href="mailto:mr.rishabhydv.dev@gmail.com">
+                    <span class="info-icon">✉️</span>
+                    <span><small>Email</small><strong>mr.rishabhydv.dev@gmail.com</strong></span>
+                </a>
+
+                <a class="info-card" href="https://linkedin.com/in/rishabh-yadav1607" target="_blank" rel="noopener">
+                    <span class="info-icon">💼</span>
+                    <span><small>LinkedIn</small><strong>rishabh-yadav1607</strong></span>
+                </a>
+
+                <div class="info-card">
+                    <span class="info-icon">📍</span>
+                    <span><small>Location</small><strong>Amethi, Uttar Pradesh, India</strong></span>
+                </div>
+            </div>
+
+            <form class="contact-form" id="contactForm" action="https://formspree.io/f/mjyrydqq" method="POST">
+                <!-- Formspree -->
+                <input type="text" name="_gotcha" class="botcheck" tabindex="-1" autocomplete="off">
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="cName">Your Name</label>
+                        <input type="text" id="cName" name="name" placeholder="Enter your name" minlength="2"
+                            maxlength="60" autocomplete="name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="cEmail">Your Email</label>
+                        <input type="email" id="cEmail" name="email" placeholder="Enter your email" autocomplete="email"
+                            required>
+                    </div>
+                </div>
+
+                <div class="field-row">
+                    <div class="field">
+                        <label for="cPhone">Phone Number</label>
+                        <input type="tel" id="cPhone" name="phone" placeholder="10 digit mobile number"
+                            inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}"
+                            title="Enter a valid 10 digit mobile number" autocomplete="tel" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="cSubject">Subject</label>
+                        <input type="text" id="cSubject" name="_subject" placeholder="What is this about?" minlength="3"
+                            maxlength="100" required>
+                    </div>
+                </div>
+
+                <div class="field">
+                    <label for="cMessage">Message</label>
+                    <textarea id="cMessage" name="message" placeholder="Write your message here..." minlength="10"
+                        maxlength="1000" required></textarea>
+                </div>
+
+                <button type="submit" class="send-btn" id="sendBtn">Send Message</button>
+                <p class="form-note" id="formNote" role="status"></p>
+            </form>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-grid">
+
+            <div class="f-about">
+                <a href="#home" class="f-logo">Rishabh <b>Yadav</b></a>
+                <h5>• Full Stack Developer • Ethical Hacker</h5>
+                <p>Crafting responsive, secure, and scalable websites, one line of code at a time.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="f-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Let's Connect</h4>
+                <div class="socials">
+                    <a href="https://github.com/rishabh1607" target="_blank" rel="noopener" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                        </svg>
+                    </a>
+
+                    <a href="https://linkedin.com/in/rishabh-yadav1607" target="_blank" rel="noopener"
+                        aria-label="LinkedIn">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                        </svg>
+                    </a>
+
+                    <a href="https://youtube.com/@Diploma_Network" target="_blank" rel="noopener" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+                        </svg>
+                    </a>
+
+                    <a href="mailto:mr.rishabhydv.dev@gmail.com" aria-label="Email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="5" width="18" height="14" rx="2" />
+                            <path d="m3 7 9 6 9-6" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-skills">
+                <p>Built with HTML • CSS • JAVASCRIPT • Hosted On Github • <span>Build Today - Success Tomorrow</span>
+                </p>
+            </div>
+            <p>Every great project begins with a spark of curiosity and dedication. Crafted with
+                💻 passion and ❤️ love by <span>Rishabh Yadav</span> — a student of <span>Government Polytechnic
+                    Premdhar Patti Pratapgarh</span> striving to turn imagination into innovation.</p>
+            <p class="copy">© <span id="year"></span> Rishabh Yadav. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
